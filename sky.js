@@ -59,9 +59,9 @@
 
   // ---------- constellation: five prayers ----------
   const stars = [
-    { k: "st-fajr", x: 330, y: 310, t: "05:12" }, { k: "st-dhuhr", x: 440, y: 170, t: "12:03" },
-    { k: "st-asr", x: 570, y: 245, t: "15:28" }, { k: "st-maghrib", x: 710, y: 100, t: "18:19" },
-    { k: "st-isha", x: 850, y: 150, t: "19:49" }
+    { k: "st-fajr", x: 320, y: 285, t: "05:12" }, { k: "st-dhuhr", x: 420, y: 150, t: "12:03" },
+    { k: "st-asr", x: 510, y: 215, t: "15:28" }, { k: "st-maghrib", x: 650, y: 85, t: "18:19" },
+    { k: "st-isha", x: 820, y: 130, t: "19:49" }
   ];
   const lines = document.getElementById("starLines"), nodes = document.getElementById("starNodes");
   for (let i = 0; i < stars.length - 1; i++) {

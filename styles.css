@@ -172,7 +172,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .hero-meta{order:2;margin:26px 0 0;max-width:none}
   .hero-copy{order:1;margin:auto 0 0}
   .hero-meta{display:none}
-  .stars{top:64px;height:300px}
+  .stars{top:64px;height:300px;left:-9%;width:109%}
   .st-name{font-size:21px}.st-time{font-size:18px}
   .plant{top:auto;bottom:4%;right:2%;width:38vw}
   .plant{left:auto;right:-6%;transform:none;width:44vw;bottom:auto;top:16%}

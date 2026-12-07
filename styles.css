@@ -4,13 +4,13 @@
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:72px}
 body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
-.skip-link{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:8px 14px;z-index:100}
-.skip-link:focus{left:8px}
+.skip-link{position:absolute;inset-inline-start:8px;top:8px;transform:translateY(-300%);background:#fff;color:var(--ink);padding:8px 14px;z-index:100}
+.skip-link:focus{transform:none}
 
 /* header */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,backdrop-filter .3s}
@@ -59,7 +59,7 @@ a{color:inherit}
 .hero-note{margin-top:14px;font-size:.88rem;line-height:1.55;opacity:.85;font-weight:300}
 .hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .badge{font:400 .66rem var(--mono);letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.55);padding:4px 10px}
-.hero-copy{grid-column:8/span 5;position:relative;z-index:3;align-self:center;margin-top:6vh;text-align:start}
+.hero-copy{grid-column:8/span 5;position:relative;z-index:3;align-self:center;margin-top:12vh;text-align:start}
 .hero-kicker{opacity:.8;margin-bottom:16px}
 .hero h1{font-weight:600;font-size:clamp(2.4rem,4.6vw,4.4rem);line-height:1.04;letter-spacing:-.02em}
 .hero h1 em{font-style:normal;font-weight:300;display:block}

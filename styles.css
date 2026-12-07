@@ -41,7 +41,7 @@ a{color:inherit}
 .hero{position:relative;height:100svh;min-height:640px;max-height:1000px;background:linear-gradient(180deg,#1d52f0 0%,#0f3fe0 55%,#1346e6 100%);color:#fff;overflow:hidden;display:grid;grid-template-columns:repeat(12,1fr);align-items:center;padding:110px clamp(28px,6vw,96px) 70px;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 62% 78%,rgba(255,193,210,.22),transparent 70%);z-index:-1}
 .sky{position:absolute;inset:0;z-index:0;pointer-events:none}
-.stars{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;transition:transform .5s var(--ease)}
+.stars{direction:ltr;position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;transition:transform .5s var(--ease)}
 .stars line{transition:stroke-dashoffset 1.6s ease}
 .star{opacity:0;transition:opacity .9s var(--d,0s)}
 .sky-ready .star{opacity:1}

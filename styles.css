@@ -79,16 +79,6 @@ button { font: inherit; cursor: pointer; }
 .glass-core { position: absolute; top: 50%; left: 50%; translate: -50% -50%; display: grid; place-items: center; width: 148px; height: 148px; border-radius: 40px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 24px 60px rgba(0, 0, 0, .3), inset 0 1px 0 rgba(255, 255, 255, .18); backdrop-filter: blur(4px); animation: core-float 7s ease-in-out infinite; }
 .glass-core img { width: 104px; height: 104px; border-radius: 28px; }
 @keyframes core-float { 0%, 100% { transform: translateY(-8px); } 50% { transform: translateY(10px); } }
-.satellite { position: absolute; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 13px; background: rgba(9, 46, 44, .78); border: 1px solid rgba(255, 255, 255, .14); color: #e7efe6; font-size: 12.5px; font-weight: 600; box-shadow: 0 14px 30px rgba(0, 0, 0, .28); animation: sat-bob 5.5s ease-in-out infinite; }
-.sat-icon { color: var(--gold); font-size: 15px; }
-.sat-quran { top: 16%; inset-inline-start: 7%; animation-delay: -.8s; }
-.sat-qibla { top: 44%; inset-inline-end: 6%; animation-delay: -2.4s; }
-.sat-dhikr { bottom: 13%; inset-inline-start: 13%; animation-delay: -4s; }
-@keyframes sat-bob { 0%, 100% { transform: translateY(-5px); } 50% { transform: translateY(7px); } }
-.star { position: absolute; color: var(--gold); opacity: .8; }
-.star-one { top: 10%; inset-inline-end: 20%; font-size: 18px; }
-.star-two { bottom: 24%; inset-inline-end: 14%; color: #a8cfb2; font-size: 15px; }
-.star-three { top: 58%; inset-inline-start: 9%; font-size: 13px; color: #cfe3c0; }
 
 /* ---------- Sections ---------- */
 .section { max-width: 1180px; margin: 0 auto; padding: clamp(64px, 9vh, 104px) 22px; }
@@ -116,7 +106,6 @@ button { font: inherit; cursor: pointer; }
 .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .feature-card { padding: 26px 24px; border: 1px solid var(--line); border-radius: 20px; background: var(--white); transition: translate .2s, box-shadow .25s, border-color .25s; }
 .feature-card:hover { translate: 0 -4px; border-color: #c4d3c7; box-shadow: 0 16px 36px rgba(27, 54, 44, .09); }
-.feature-icon { display: inline-grid; place-items: center; width: 46px; height: 46px; margin-bottom: 14px; border-radius: 14px; background: var(--mint-2); font-size: 22px; }
 .feature-card h3 { margin: 0 0 7px; font-size: 16.5px; font-weight: 700; letter-spacing: -.015em; }
 .feature-card p { margin: 0; color: var(--ink-soft); font-size: 13.5px; line-height: 1.75; }
 
@@ -143,7 +132,6 @@ button { font: inherit; cursor: pointer; }
 .trust { padding-top: 10px; }
 .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .trust-item { display: flex; align-items: flex-start; gap: 12px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
-.trust-icon { font-size: 20px; line-height: 1.4; }
 .trust-item p { margin: 0; font-size: 13px; line-height: 1.7; color: #3d4b45; }
 .trust-fineprint { margin: 18px 0 0; color: #84918a; font-size: 12px; }
 
@@ -182,7 +170,7 @@ button { font: inherit; cursor: pointer; }
 .has-js .rvl { opacity: 0; translate: 0 16px; transition: opacity .55s ease, translate .55s cubic-bezier(.16, 1, .3, 1); }
 .has-js .rvl.on { opacity: 1; translate: 0 0; }
 @media (prefers-reduced-motion: reduce) {
-  .glass-core, .satellite { animation: none; }
+  .glass-core { animation: none; }
   .has-js .rvl { opacity: 1; translate: 0 0; transition: none; }
   :root { scroll-behavior: auto; }
 }

@@ -3,62 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#082f2d">
+  <meta name="theme-color" content="#1346e6">
   <meta name="description" content="SalahNest — free, open-source Islamic companion: local prayer times, adhan reminders, Qibla, Quran and dhikr. Windows, Android and web.">
   <title>SalahNest — your day, in prayer</title>
   <link rel="icon" type="image/png" href="salahnest-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
-    <div class="nav-shell">
-      <a class="brand" href="#top" aria-label="SalahNest home">
-        <img src="salahnest-mark.png" alt="" width="34" height="34">
-        <span>SalahNest</span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
-        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span><span data-i18n="menu">Menu</span>
-      </button>
-      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
-        <a href="#features" data-i18n="nav-features">Features</a>
-        <a href="#screenshots" data-i18n="nav-screenshots">Screenshots</a>
-        <a href="#faq" data-i18n="nav-faq">FAQ</a>
-        <a href="#about" data-i18n="nav-about">About</a>
-      </nav>
-      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language to Arabic" lang="ar">العربية</button>
-      <a class="nav-cta" href="#download" data-i18n="nav-download">Download free</a>
-    </div>
-  </header>
+<div class="nav-shell">
+<a class="brand" href="#top" aria-label="SalahNest home">
+<img src="salahnest-mark.png" alt="" width="30" height="30">
+<span>SalahNest</span>
+</a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+<span class="menu-icon" aria-hidden="true"><i></i><i></i></span><span data-i18n="menu">Menu</span>
+</button>
+<nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+<a href="#features" data-i18n="nav-features">Features</a>
+<a href="#screenshots" data-i18n="nav-screenshots">Screenshots</a>
+<a href="#faq" data-i18n="nav-faq">FAQ</a>
+<a href="#about" data-i18n="nav-about">About</a>
+</nav>
+<button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language to Arabic" lang="ar">العربية</button>
+<a class="nav-cta" href="#download"><span data-i18n="nav-download">Download free</span></a>
+</div>
+</header>
+<aside class="ruler" id="ruler" aria-hidden="true"><div class="ruler-ticks"></div><div class="ruler-marker" id="rulerMarker"><span id="rulerLabel">00</span></div></aside>
 
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
-      <div class="hero-copy">
-        <p class="hero-badges"><span class="badge" data-i18n="badge-free">100% free</span><span class="badge" data-i18n="badge-opensource">Open source</span><span class="badge" data-i18n="badge-offline">Works offline</span></p>
-        <h1><span data-i18n="hero-title-a">Your day,</span> <em data-i18n="hero-title-b">in prayer.</em></h1>
-        <p class="hero-lede" data-i18n="hero-lede">SalahNest calculates prayer times on your device, reminds you with the adhan, and brings Qibla, Quran and dhikr into one calm app. No accounts, no ads, no tracking.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" id="smartDownload" href="https://github.com/MalekMahmouda/salahnest/releases/download/v1.13.0/SalahNest-Setup-1.8.0.exe" target="_blank" rel="noopener noreferrer"><span data-i18n="hero-cta">Download free</span><span class="btn-arrow" aria-hidden="true">↓</span></a>
-          <a class="text-link" id="webappLink" href="https://malekmahmouda.github.io/salahnest/" target="_blank" rel="noopener noreferrer"><span data-i18n="hero-webapp">Try the web app</span><span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="hero-platforms" data-i18n="hero-platforms">Windows · Android · Web — no sign-up needed</p>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="scene-grid"></div>
-        <div class="scene-halo"></div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
-        <div class="glass-core"><img src="salahnest-mark.png" alt="" width="150" height="150"></div>
-      </div>
-    </section>
+<canvas class="sky" id="sky" aria-hidden="true"></canvas>
+<svg class="stars" id="stars" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g id="starLines" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1"></g>
+<g id="starNodes"></g>
+</svg>
+<svg class="plant" id="plant" viewBox="0 0 300 420" aria-hidden="true"></svg>
+<div class="hero-meta">
+<p class="mono" data-i18n="hero-meta1">[ 01 / PRAYER TIMES, QIBLA, QURAN, DHIKR ]</p>
+<p class="hero-note" data-i18n="hero-note">Five prayers, five stars. SalahNest keeps the sky of your day in one calm app, computed on your own device.</p>
+<p class="hero-badges"><span class="badge" data-i18n="badge-free">100% free</span><span class="badge" data-i18n="badge-opensource">Open source</span><span class="badge" data-i18n="badge-offline">Works offline</span></p>
+</div>
+<div class="hero-copy">
+<p class="mono hero-kicker" data-i18n="hero-kicker">FREE · OPEN SOURCE · NO ACCOUNTS</p>
+<h1><span data-i18n="hero-title-a">Your day,</span> <em data-i18n="hero-title-b">in prayer.</em></h1>
+<p class="hero-lede" data-i18n="hero-lede">SalahNest calculates prayer times on your device, reminds you with the adhan, and brings Qibla, Quran and dhikr into one calm app. No accounts, no ads, no tracking.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" id="smartDownload" href="https://github.com/MalekMahmouda/salahnest/releases/download/v1.13.0/SalahNest-Setup-1.8.0.exe" target="_blank" rel="noopener noreferrer"><span data-i18n="hero-cta">Download free</span><span class="btn-arrow" aria-hidden="true">↓</span></a>
+<a class="text-link" id="webappLink" href="https://malekmahmouda.github.io/salahnest/" target="_blank" rel="noopener noreferrer"><span data-i18n="hero-webapp">Try the web app</span><span aria-hidden="true">↗</span></a>
+</div>
+<p class="hero-platforms" data-i18n="hero-platforms">Windows · Android · Web — no sign-up needed</p>
+</div>
+<p class="scroll-hint mono" data-i18n="scroll">SCROLL ↓</p>
+</section>
 
-    <!-- SCREENSHOTS -->
+<!-- SCREENSHOTS -->
     <section class="section screenshots" id="screenshots">
       <div class="section-heading">
         <p class="eyebrow" data-i18n="shots-eyebrow">REAL APP SCREENS</p>
@@ -186,6 +191,7 @@
 <script>
 const copy = {
   en: {
+    "hero-meta1": "[ 01 / PRAYER TIMES, QIBLA, QURAN, DHIKR ]", "hero-note": "Five prayers, five stars. SalahNest keeps the sky of your day in one calm app, computed on your own device.", "hero-kicker": "FREE · OPEN SOURCE · NO ACCOUNTS", "scroll": "SCROLL ↓", "st-fajr": "FAJR", "st-dhuhr": "DHUHR", "st-asr": "ASR", "st-maghrib": "MAGHRIB", "st-isha": "ISHA",
     skip: "Skip to content", menu: "Menu",
     "nav-features": "Features", "nav-screenshots": "Screenshots", "nav-faq": "FAQ", "nav-about": "About", "nav-download": "Download free",
     "badge-free": "100% free", "badge-opensource": "Open source", "badge-offline": "Works offline",
@@ -226,6 +232,7 @@ const copy = {
     "footer-line": "Free, open source, made with care.", "back-top": "Back to top"
   },
   ar: {
+    "hero-meta1": "[ ٠١ / المواقيت · القبلة · القرآن · الأذكار ]", "hero-note": "خمس صلوات، خمس نجوم. صلاح نست يجمع سماء يومك في تطبيق هادئ، يحسب كل شيء على جهازك.", "hero-kicker": "مجاني · مفتوح المصدر · بدون حسابات", "scroll": "مرّر ↓", "st-fajr": "الفجر", "st-dhuhr": "الظهر", "st-asr": "العصر", "st-maghrib": "المغرب", "st-isha": "العشاء",
     skip: "انتقل إلى المحتوى", menu: "القائمة",
     "nav-features": "المميزات", "nav-screenshots": "لقطات التطبيق", "nav-faq": "أسئلة شائعة", "nav-about": "عن المطوّر", "nav-download": "حمّل مجانًا",
     "badge-free": "مجاني 100%", "badge-opensource": "مفتوح المصدر", "badge-offline": "يعمل بدون إنترنت",
@@ -354,16 +361,7 @@ document.querySelectorAll("[data-shot-theme]").forEach((button) => {
   });
 });
 
-// Gentle reveal, only when JS is on
-if ("IntersectionObserver" in window) {
-  const revealObserver = new IntersectionObserver((entries) => entries.forEach((entry) => {
-    if (entry.isIntersecting) { entry.target.classList.add("on"); revealObserver.unobserve(entry.target); }
-  }), { threshold: 0.06 });
-  document.querySelectorAll(".shot-card, .feature-card, .download-card, .trust-item, .faq-list details, .ow-card, .about-lede, .section-heading").forEach((el) => {
-    el.classList.add("rvl");
-    revealObserver.observe(el);
-  });
-}
 </script>
+<script src="sky.js?v=4"></script>
 </body>
 </html>

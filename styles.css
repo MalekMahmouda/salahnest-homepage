@@ -272,7 +272,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--s
 /* ── Platform-aware download pick ── */
 .dl-btn-rec{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 10px 28px rgba(19,70,230,.28)}
 .dl-btn-rec:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
-.dl-rec-tag{position:absolute;bottom:14px;inset-inline-end:20px;font:500 .62rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:4px 10px}
+.dl-rec-tag{justify-self:start;margin-top:6px;font:500 .62rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:4px 10px}
 
 /* ── GitHub social proof near downloads ── */
 .gh-proof{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}

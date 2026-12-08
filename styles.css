@@ -295,3 +295,39 @@ body.lb-open{overflow:hidden}
 .lb-next{inset-inline-end:16px;top:50%;transform:translateY(-50%)}
 .lb-prev:hover,.lb-next:hover{transform:translateY(-50%) scale(1.06)}
 @media (max-width:640px){.lb-prev,.lb-next{display:none}.lb-stage{max-width:96vw}}
+
+/* ── Hero prayer timeline demo ── */
+.hero-tl{margin-top:22px;max-width:480px}
+.hero-tl-title{opacity:.72;margin-bottom:8px}
+.hero-tl-track{display:flex;gap:2px;position:relative;padding:4px 2px}
+.hero-tl-track::before{content:"";position:absolute;top:14px;inset-inline:18px;height:2px;background:#fff;opacity:.22;border-radius:2px}
+.tl-dot{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;background:none;border:none;cursor:pointer;color:#fff;font:inherit;padding:4px 2px}
+.tl-pt{width:12px;height:12px;border-radius:50%;background:#fff;opacity:.45;transition:transform .25s var(--ease),opacity .25s,box-shadow .25s}
+.tl-dot:hover .tl-pt{opacity:.75}
+.tl-dot.on .tl-pt{opacity:1;transform:scale(1.3);box-shadow:0 0 14px 3px rgba(255,255,255,.5)}
+.tl-nm{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;opacity:.65}
+.tl-dot.on .tl-nm{opacity:1;font-weight:700}
+.hero-tl-card{margin-top:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:14px 18px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.tl-main{display:flex;align-items:baseline;gap:12px}
+.tl-main b{font-size:1.15rem}
+.tl-time{font-family:var(--mono);font-size:.95rem;opacity:.9;font-variant-numeric:tabular-nums}
+.tl-play{display:inline-flex;align-items:center;gap:7px;margin-top:8px;background:#fff;color:var(--blue-deep);border:none;border-radius:99px;padding:6px 14px;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;transition:transform .2s var(--ease)}
+.tl-play:hover{transform:scale(1.04)}
+.tl-play.playing{opacity:.75}
+.tl-note{font-size:.68rem;opacity:.6;margin-top:8px}
+.tl-pop{animation:tlPop .4s var(--ease)}
+@keyframes tlPop{0%{transform:translateY(5px);opacity:.35}100%{transform:none;opacity:1}}
+
+/* ── Community proof carousel ── */
+.community .cm-carousel{max-width:540px;margin:0 auto}
+.cm-track{display:grid}
+.cm-card{grid-area:1/1;opacity:0;pointer-events:none;transition:opacity .45s var(--ease);text-align:center;background:#fff;border:2px solid var(--ink);border-radius:20px;padding:28px 24px;margin:0;min-height:190px;display:flex;flex-direction:column;justify-content:center;gap:6px;box-shadow:6px 6px 0 rgba(10,26,77,.12)}
+.cm-card.on{opacity:1;pointer-events:auto}
+.cm-big{display:block;font-size:2.1rem;font-weight:800;line-height:1.1}
+.cm-stars-row{color:#f5b301;letter-spacing:4px;font-size:1.1rem;text-shadow:0 1px 0 rgba(10,26,77,.15)}
+.cm-sub{opacity:.7;font-size:.82rem}
+.cm-link{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.cm-dots{display:flex;gap:9px;justify-content:center;margin-top:16px}
+.cm-dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink);background:transparent;opacity:.3;cursor:pointer;padding:0;transition:opacity .2s,background .2s}
+.cm-dot.on{opacity:1;background:var(--ink)}
+@media(prefers-reduced-motion:reduce){.tl-pop{animation:none}.cm-card{transition:none}.tl-pt{transition:none}}

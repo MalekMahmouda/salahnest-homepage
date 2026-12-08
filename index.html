@@ -61,6 +61,21 @@
 <a class="text-link" id="webappLink" href="https://malekmahmouda.github.io/salahnest/" target="_blank" rel="noopener noreferrer"><span data-i18n="hero-webapp">Try the web app</span><span aria-hidden="true">↗</span></a>
 </div>
 <p class="hero-platforms" data-i18n="hero-platforms">Windows · Android · Web — no sign-up needed</p>
+<div class="hero-tl" id="heroTl">
+<p class="hero-tl-title mono" data-i18n="tl-title">Try it — pick a prayer</p>
+<div class="hero-tl-track" role="tablist" aria-label="Prayer timeline">
+<button class="tl-dot on" data-p="fajr" role="tab" aria-selected="true" type="button"><span class="tl-pt" aria-hidden="true"></span><span class="tl-nm" data-i18n="st-fajr">FAJR</span></button>
+<button class="tl-dot" data-p="dhuhr" role="tab" aria-selected="false" type="button"><span class="tl-pt" aria-hidden="true"></span><span class="tl-nm" data-i18n="st-dhuhr">DHUHR</span></button>
+<button class="tl-dot" data-p="asr" role="tab" aria-selected="false" type="button"><span class="tl-pt" aria-hidden="true"></span><span class="tl-nm" data-i18n="st-asr">ASR</span></button>
+<button class="tl-dot" data-p="maghrib" role="tab" aria-selected="false" type="button"><span class="tl-pt" aria-hidden="true"></span><span class="tl-nm" data-i18n="st-maghrib">MAGHRIB</span></button>
+<button class="tl-dot" data-p="isha" role="tab" aria-selected="false" type="button"><span class="tl-pt" aria-hidden="true"></span><span class="tl-nm" data-i18n="st-isha">ISHA</span></button>
+</div>
+<div class="hero-tl-card" id="tlCard" role="tabpanel">
+<div class="tl-main"><b id="tlName">Fajr</b><span class="tl-time" id="tlTime">05:25 AM</span></div>
+<button class="tl-play" id="tlPlay" type="button"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><span data-i18n="tl-listen">Hear the adhan tone</span></button>
+<p class="tl-note" data-i18n="tl-note">Demo preview — the app calculates your real times on your device.</p>
+</div>
+</div>
 </div>
 <p class="scroll-hint mono" data-i18n="scroll">SCROLL ↓</p>
 </section>
@@ -151,6 +166,37 @@
         <div class="trust-item"><p data-i18n="t4">Open source — read every line on GitHub.</p></div>
       </div>
       <p class="trust-fineprint" data-i18n="trust-fineprint">Heads up: city search uses a geocoding service, and some audio or font content loads online. Web-browser reminders need the tab open.</p>
+    </section>
+
+    <!-- COMMUNITY PROOF -->
+    <section class="section community" id="community">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="cm-eyebrow">COMMUNITY PROOF</p>
+        <h2 data-i18n="cm-title">Open, and already in use</h2>
+        <p class="section-note" data-i18n="cm-note">Live numbers from the public GitHub repo — nothing self-reported.</p>
+      </div>
+      <div class="cm-carousel" id="cmCarousel">
+        <div class="cm-track" id="cmTrack">
+          <figure class="cm-card on">
+            <div class="cm-stars-row" aria-hidden="true">★★★★★</div>
+            <b class="cm-big" id="cmStarCount">—</b>
+            <p><a class="cm-link" href="https://github.com/MalekMahmouda/salahnest" target="_blank" rel="noopener noreferrer"><span data-i18n="cm-c1-t">Star it on GitHub</span><span aria-hidden="true"> ↗</span></a></p>
+            <p class="cm-sub" data-i18n="cm-c1-p">Every star tells another Muslim the app is worth a look.</p>
+          </figure>
+          <figure class="cm-card">
+            <b class="cm-big" id="cmDlCount">—</b>
+            <p data-i18n="cm-c2-t">Downloads across releases</p>
+            <p class="cm-sub"><span id="cmRelCount">—</span> <span data-i18n="cm-releases">releases published</span> · <span data-i18n="cm-c2-p">Counted by GitHub from the public release assets.</span></p>
+          </figure>
+          <figure class="cm-card">
+            <b class="cm-big">100%</b>
+            <p data-i18n="cm-c3-t">Open source</p>
+            <p class="cm-sub" data-i18n="cm-c3-p">Read every line, or be the first to leave a review.</p>
+            <p><a class="cm-link" href="https://github.com/MalekMahmouda/salahnest" target="_blank" rel="noopener noreferrer"><span data-i18n="cm-c3-link">Open the repo</span><span aria-hidden="true"> ↗</span></a></p>
+          </figure>
+        </div>
+        <div class="cm-dots" id="cmDots"></div>
+      </div>
     </section>
 
     <div class="plate" role="img" aria-label="Painting: a man prays in the desert at midday"><p>Jean-Léon Gérôme, Prayer in the Desert, 1864 · public domain</p></div>
@@ -253,7 +299,17 @@ const copy = {
     "about-github": "Follow the code on GitHub",
     "footer-line": "Free, open source, made with care.", "back-top": "Back to top",
     "dl-recommended": "Recommended for your device", "gh-stars": "on GitHub", "gh-community": "Join the community",
-    "lb-close": "Close", "lb-prev": "Previous screenshot", "lb-next": "Next screenshot"
+    "lb-close": "Close", "lb-prev": "Previous screenshot", "lb-next": "Next screenshot",
+    "tl-title": "Try it — pick a prayer", "tl-listen": "Hear the adhan tone",
+    "tl-note": "Demo preview — the app calculates your real times on your device.",
+    "tl-n-fajr": "Fajr", "tl-n-dhuhr": "Dhuhr", "tl-n-asr": "Asr", "tl-n-maghrib": "Maghrib", "tl-n-isha": "Isha",
+    "tl-t-fajr": "05:25 AM", "tl-t-dhuhr": "12:12 PM", "tl-t-asr": "03:17 PM", "tl-t-maghrib": "05:39 PM", "tl-t-isha": "07:09 PM",
+    "cm-eyebrow": "COMMUNITY PROOF", "cm-title": "Open, and already in use",
+    "cm-note": "Live numbers from the public GitHub repo — nothing self-reported.",
+    "cm-c1-t": "Star it on GitHub", "cm-c1-p": "Every star tells another Muslim the app is worth a look.",
+    "cm-c2-t": "Downloads across releases", "cm-c2-p": "Counted by GitHub from the public release assets.",
+    "cm-c3-t": "Open source", "cm-c3-p": "Read every line, or be the first to leave a review.",
+    "cm-c3-link": "Open the repo", "cm-releases": "releases published"
   },
   ar: {
     "hero-meta1": "[ ٠١ / المواقيت · القبلة · القرآن · الأذكار ]", "hero-note": "خمس صلوات، خمس نجوم. صلاح نست يجمع سماء يومك في تطبيق هادئ، يحسب كل شيء على جهازك.", "hero-kicker": "مجاني · مفتوح المصدر · بدون حسابات", "scroll": "مرّر ↓", "st-fajr": "الفجر", "st-dhuhr": "الظهر", "st-asr": "العصر", "st-maghrib": "المغرب", "st-isha": "العشاء",
@@ -296,7 +352,17 @@ const copy = {
     "about-github": "تابع الكود على GitHub",
     "footer-line": "مجاني، مفتوح المصدر، وصُنع بعناية.", "back-top": "إلى الأعلى",
     "dl-recommended": "مناسب لجهازك", "gh-stars": "على GitHub", "gh-community": "انضم إلى المجتمع",
-    "lb-close": "إغلاق", "lb-prev": "اللقطة السابقة", "lb-next": "اللقطة التالية"
+    "lb-close": "إغلاق", "lb-prev": "اللقطة السابقة", "lb-next": "اللقطة التالية",
+    "tl-title": "جرّبها — اختر صلاة", "tl-listen": "اسمع نغمة الأذان",
+    "tl-note": "معاينة تجريبية — التطبيق يحسب مواقيتك الحقيقية على جهازك.",
+    "tl-n-fajr": "الفجر", "tl-n-dhuhr": "الظهر", "tl-n-asr": "العصر", "tl-n-maghrib": "المغرب", "tl-n-isha": "العشاء",
+    "tl-t-fajr": "٠٥:٢٥ ص", "tl-t-dhuhr": "١٢:١٢ م", "tl-t-asr": "٠٣:١٧ م", "tl-t-maghrib": "٠٥:٣٩ م", "tl-t-isha": "٠٧:٠٩ م",
+    "cm-eyebrow": "إثبات المجتمع", "cm-title": "مفتوح، ومُستخدم بالفعل",
+    "cm-note": "أرقام حية من مستودع GitHub العام — لا شيء مُعلن منّا.",
+    "cm-c1-t": "ضع نجمة على GitHub", "cm-c1-p": "كل نجمة تخبر مسلمًا آخر أن التطبيق يستحق التجربة.",
+    "cm-c2-t": "تنزيلات عبر الإصدارات", "cm-c2-p": "يحسبها GitHub من ملفات الإصدارات العامة.",
+    "cm-c3-t": "مفتوح المصدر", "cm-c3-p": "اقرأ كل سطر، أو كن أول من يترك مراجعة.",
+    "cm-c3-link": "افتح المستودع", "cm-releases": "إصدارًا منشورًا"
   }
 };
 
@@ -470,6 +536,130 @@ document.querySelectorAll("[data-shot-theme]").forEach((button) => {
     });
   });
 });
+
+// Interactive hero prayer timeline: pick a prayer, see a demo time and hear
+// a soft adhan-tone preview (synthesized with WebAudio — no audio assets).
+(function heroTimeline() {
+  const root = document.getElementById("heroTl");
+  if (!root) return;
+  const dots = Array.from(root.querySelectorAll(".tl-dot"));
+  const nameEl = document.getElementById("tlName");
+  const timeEl = document.getElementById("tlTime");
+  const card = document.getElementById("tlCard");
+  const playBtn = document.getElementById("tlPlay");
+  const PRAYERS = ["fajr", "dhuhr", "asr", "maghrib", "isha"];
+  const FREQ = { fajr: 392, dhuhr: 440, asr: 493.88, maghrib: 523.25, isha: 587.33 };
+  let current = "fajr";
+  let audioCtx = null;
+  const lang = () => (document.documentElement.lang === "ar" ? "ar" : "en");
+  function select(p, focus) {
+    if (PRAYERS.indexOf(p) < 0) return;
+    current = p;
+    dots.forEach((d) => {
+      const on = d.dataset.p === p;
+      d.classList.toggle("on", on);
+      d.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    nameEl.textContent = copy[lang()]["tl-n-" + p] || p;
+    timeEl.textContent = copy[lang()]["tl-t-" + p] || "";
+    card.classList.remove("tl-pop");
+    void card.offsetWidth;
+    card.classList.add("tl-pop");
+    if (focus) { const d = dots.find((x) => x.dataset.p === p); if (d) d.focus(); }
+  }
+  dots.forEach((d) => d.addEventListener("click", () => select(d.dataset.p)));
+  root.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const i = PRAYERS.indexOf(current);
+    const fwd = (e.key === "ArrowRight") !== (document.documentElement.dir === "rtl");
+    e.preventDefault();
+    select(PRAYERS[(i + (fwd ? 1 : -1) + PRAYERS.length) % PRAYERS.length], true);
+  });
+  playBtn.addEventListener("click", () => {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      audioCtx = audioCtx || new AC();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const base = FREQ[current] || 440;
+      const t0 = audioCtx.currentTime + 0.02;
+      [1, 1.25, 1.5].forEach((mult, i) => {
+        const t = t0 + i * 0.38;
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.type = "sine";
+        o.frequency.value = base * mult;
+        g.gain.setValueAtTime(0, t);
+        g.gain.linearRampToValueAtTime(0.16, t + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.5);
+        o.connect(g).connect(audioCtx.destination);
+        o.start(t);
+        o.stop(t + 0.55);
+      });
+      playBtn.classList.add("playing");
+      setTimeout(() => playBtn.classList.remove("playing"), 1300);
+    } catch (err) { /* audio unavailable — the preview card still works */ }
+  });
+  const langToggle = document.getElementById("languageToggle");
+  if (langToggle) langToggle.addEventListener("click", () => setTimeout(() => select(current), 0));
+  select("fajr");
+})();
+
+// Community proof: live repo stats + a calm auto-rotating card carousel.
+(function communityProof() {
+  const section = document.getElementById("community");
+  if (!section) return;
+  const cards = Array.from(section.querySelectorAll(".cm-card"));
+  const dotsWrap = document.getElementById("cmDots");
+  const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let idx = 0;
+  let timer = null;
+  function go(i) {
+    idx = (i + cards.length) % cards.length;
+    cards.forEach((c, j) => c.classList.toggle("on", j === idx));
+    Array.from(dotsWrap.children).forEach((d, j) => {
+      d.classList.toggle("on", j === idx);
+      d.setAttribute("aria-current", j === idx ? "true" : "false");
+    });
+  }
+  cards.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "cm-dot" + (i === 0 ? " on" : "");
+    b.setAttribute("aria-label", "Show card " + (i + 1) + " of " + cards.length);
+    b.addEventListener("click", () => { go(i); restart(); });
+    dotsWrap.appendChild(b);
+  });
+  function restart() {
+    if (reduced) return;
+    clearInterval(timer);
+    timer = setInterval(() => go(idx + 1), 5000);
+  }
+  section.addEventListener("pointerenter", () => clearInterval(timer));
+  section.addEventListener("pointerleave", restart);
+  section.addEventListener("focusin", () => clearInterval(timer));
+  section.addEventListener("focusout", restart);
+  restart();
+
+  // Live numbers from the public GitHub API. Honest fallback: the dashes stay.
+  const starEl = document.getElementById("cmStarCount");
+  fetch("https://api.github.com/repos/MalekMahmouda/salahnest", { headers: { Accept: "application/vnd.github+json" } })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => { if (d && typeof d.stargazers_count === "number") starEl.textContent = String(d.stargazers_count); })
+    .catch(() => {});
+  const dlEl = document.getElementById("cmDlCount");
+  const relEl = document.getElementById("cmRelCount");
+  fetch("https://api.github.com/repos/MalekMahmouda/salahnest/releases?per_page=100", { headers: { Accept: "application/vnd.github+json" } })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((list) => {
+      if (!Array.isArray(list)) return;
+      let dl = 0;
+      list.forEach((rel) => (rel.assets || []).forEach((a) => { dl += a.download_count || 0; }));
+      dlEl.textContent = dl.toLocaleString();
+      relEl.textContent = String(list.length);
+    })
+    .catch(() => {});
+})();
 
 </script>
 <script src="sky.js?v=5"></script>

@@ -10,7 +10,6 @@ The static site is served from the repository root:
 
 - `index.html` — semantic page structure and bilingual content hooks
 - `styles.css` — responsive visual design, RTL layout, and reduced-motion-aware transitions
-- `script.js` — language switching, mobile navigation, and optional scroll reveals
 - `salahnest-mark.png` — the existing SalahNest app icon
 - `eduverse-redesign.webp` — the actual public Eduverse sign-in / landing screenshot, with no student-specific records
 
